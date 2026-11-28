@@ -1,42 +1,422 @@
+/* Piscinas Magdalena - hoja de estilos principal */
+
 :root {
-  --color-principal: #0b5e7e;
-  --color-texto: #1f2933;
-  --color-fondo: #ffffff;
+  --azul-profundo: #12476b;
+  --turquesa: #1fa3c4;
+  --amarillo: #f4b833;
+  --texto: #1f2933;
+  --texto-suave: #52606d;
+  --fondo: #ffffff;
+  --fondo-alt: #eef6f9;
+  --borde: #d5e3ea;
+  --radio: 10px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
 }
 
 * {
-  box-sizing: border-box;
   margin: 0;
   padding: 0;
 }
 
-body {
-  font-family: system-ui, sans-serif;
-  line-height: 1.6;
-  color: var(--color-texto);
-  background: var(--color-fondo);
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 4.5rem;
 }
 
-.site-header,
-.site-footer {
-  background: var(--color-principal);
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.65;
+  color: var(--texto);
+  background: var(--fondo);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: var(--azul-profundo);
+}
+
+ul {
+  list-style: none;
+}
+
+h1, h2, h3 {
+  line-height: 1.2;
+  color: var(--azul-profundo);
+}
+
+h2 {
+  font-size: 1.75rem;
+  margin-bottom: 1.25rem;
+}
+
+h3 {
+  font-size: 1.15rem;
+  margin-bottom: 0.5rem;
+}
+
+.contenedor {
+  max-width: 1050px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.contenedor.angosto {
+  max-width: 760px;
+}
+
+.salto {
+  position: absolute;
+  left: -999px;
+  top: 0;
+  background: var(--amarillo);
+  color: var(--texto);
+  padding: 0.5rem 1rem;
+  z-index: 100;
+}
+
+.salto:focus {
+  left: 0;
+}
+
+/* Encabezado */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: var(--azul-profundo);
+}
+
+.header-interno {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+  padding-top: 0.6rem;
+  padding-bottom: 0.6rem;
+}
+
+.marca {
   color: #fff;
-  padding: 1rem;
-  text-align: center;
+  font-weight: 700;
+  font-size: 1.2rem;
+  text-decoration: none;
+}
+
+.site-header nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.15rem 1rem;
 }
 
 .site-header nav a {
   color: #fff;
-  margin: 0 0.75rem;
   text-decoration: none;
+  font-size: 0.95rem;
+  padding: 0.2rem 0;
+  border-bottom: 2px solid transparent;
 }
 
-.site-header nav a:hover {
-  text-decoration: underline;
+.site-header nav a:hover,
+.site-header nav a:focus-visible {
+  border-bottom-color: var(--amarillo);
 }
 
-main section {
-  max-width: 900px;
+/* Portada */
+.hero {
+  min-height: 420px;
+  display: flex;
+  align-items: center;
+  padding: 3rem 1rem;
+  color: #fff;
+  background:
+    linear-gradient(90deg, rgba(10, 45, 75, 0.78) 0%, rgba(10, 45, 75, 0.35) 70%, rgba(10, 45, 75, 0.15) 100%),
+    url("../img/banner-agua.jpg") center / cover no-repeat;
+}
+
+.hero-texto {
+  max-width: 1050px;
+  width: 100%;
   margin: 0 auto;
-  padding: 2rem 1rem;
+  padding: 0 1rem;
+}
+
+.hero h1 {
+  color: #fff;
+  font-size: clamp(2rem, 6vw, 3.4rem);
+  margin-bottom: 0.4rem;
+}
+
+.hero-sub {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--amarillo);
+  margin-bottom: 0.75rem;
+}
+
+.hero-texto > p:not(.hero-sub) {
+  max-width: 34rem;
+}
+
+/* Botones */
+.botones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.boton {
+  display: inline-block;
+  padding: 0.7rem 1.4rem;
+  border-radius: 999px;
+  font-weight: 600;
+  text-decoration: none;
+  border: 2px solid transparent;
+}
+
+.boton-primario {
+  background: var(--amarillo);
+  color: var(--texto);
+}
+
+.boton-primario:hover,
+.boton-primario:focus-visible {
+  background: #ffc94d;
+}
+
+.boton-secundario {
+  border-color: #fff;
+  color: #fff;
+}
+
+.boton-secundario:hover,
+.boton-secundario:focus-visible {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.boton-secundario-oscuro {
+  border-color: var(--azul-profundo);
+  color: var(--azul-profundo);
+}
+
+.boton-secundario-oscuro:hover,
+.boton-secundario-oscuro:focus-visible {
+  background: var(--azul-profundo);
+  color: #fff;
+}
+
+/* Secciones */
+.seccion {
+  padding: 3.5rem 0;
+}
+
+.seccion-alt {
+  background: var(--fondo-alt);
+}
+
+/* Servicios */
+.tarjetas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+.tarjeta {
+  background: var(--fondo);
+  border: 1px solid var(--borde);
+  border-top: 4px solid var(--turquesa);
+  border-radius: var(--radio);
+  padding: 1.25rem;
+}
+
+.tarjeta p {
+  color: var(--texto-suave);
+}
+
+/* Horarios y tarifas */
+.dos-columnas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.25rem;
+}
+
+.panel {
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  padding: 1.5rem;
+}
+
+.horario div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid var(--borde);
+}
+
+.horario dt {
+  font-weight: 600;
+}
+
+.precio {
+  font-size: 2.6rem;
+  font-weight: 700;
+  color: var(--azul-profundo);
+  line-height: 1.1;
+  margin: 0.25rem 0 0.5rem;
+}
+
+.nota {
+  margin-top: 0.75rem;
+  font-size: 0.92rem;
+  color: var(--texto-suave);
+}
+
+/* Galería */
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 0.9rem;
+}
+
+.galeria figure {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radio);
+  background: var(--borde);
+}
+
+.galeria img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.galeria figure:hover img {
+  transform: scale(1.04);
+}
+
+.galeria figcaption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 1.2rem 0.8rem 0.55rem;
+  font-size: 0.92rem;
+  color: #fff;
+  background: linear-gradient(transparent, rgba(10, 45, 75, 0.85));
+}
+
+/* Reglamento */
+.reglas ul li {
+  position: relative;
+  padding: 0.5rem 0 0.5rem 1.4rem;
+  border-bottom: 1px solid var(--borde);
+}
+
+.reglas ul li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 1.05rem;
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 50%;
+  background: var(--turquesa);
+}
+
+/* Mapa */
+.mapa {
+  margin-top: 1rem;
+  border-radius: var(--radio);
+  overflow: hidden;
+  border: 1px solid var(--borde);
+}
+
+.mapa iframe {
+  display: block;
+  width: 100%;
+  height: 380px;
+  border: 0;
+}
+
+/* Contacto */
+.contactos li {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+  padding: 0.85rem 0;
+  border-bottom: 1px solid var(--borde);
+}
+
+.contactos span {
+  color: var(--texto-suave);
+}
+
+.contactos a {
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+/* Pie */
+.site-footer {
+  background: var(--azul-profundo);
+  color: #fff;
+  text-align: center;
+  padding: 1.75rem 0;
+  font-size: 0.92rem;
+}
+
+.site-footer a {
+  color: #fff;
+}
+
+.credito {
+  margin-top: 0.35rem;
+  opacity: 0.85;
+}
+
+/* Pantallas pequeñas */
+@media (max-width: 600px) {
+  h2 {
+    font-size: 1.5rem;
+  }
+
+  .seccion {
+    padding: 2.5rem 0;
+  }
+
+  .hero {
+    min-height: 360px;
+    background:
+      linear-gradient(rgba(10, 45, 75, 0.7), rgba(10, 45, 75, 0.45)),
+      url("../img/banner-agua.jpg") center / cover no-repeat;
+  }
+
+  .mapa iframe {
+    height: 300px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .galeria img {
+    transition: none;
+  }
 }
