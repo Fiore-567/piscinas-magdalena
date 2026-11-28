@@ -3,52 +3,179 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Piscinas Magdalena | San Juan de Puriscal</title>
-  <meta name="description" content="Piscinas Magdalena, balneario familiar en San Juan de Puriscal. Servicios, horarios, tarifas y ubicación.">
+  <title>Piscinas Magdalena | Balneario en San Juan de Puriscal</title>
+  <meta name="description" content="Piscinas Magdalena, balneario en San Juan de Puriscal, San José. Piscinas, bar, restaurante y más. Horarios, tarifas y cómo llegar.">
   <link rel="stylesheet" href="css/styles.css">
   <script src="js/main.js" defer></script>
 </head>
 <body>
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+
   <header class="site-header">
-    <h1>Piscinas Magdalena</h1>
-    <nav aria-label="Navegación principal">
-      <a href="#inicio">Inicio</a>
-      <a href="#servicios">Servicios</a>
-      <a href="#horarios">Horarios y tarifas</a>
-      <a href="#ubicacion">Ubicación</a>
-      <a href="#contacto">Contacto</a>
-    </nav>
+    <div class="contenedor header-interno">
+      <a class="marca" href="#inicio">Piscinas Magdalena</a>
+      <nav aria-label="Navegación principal">
+        <a href="#servicios">Servicios</a>
+        <a href="#horarios">Horarios y tarifas</a>
+        <a href="#galeria">Galería</a>
+        <a href="#reglamento">Reglamento</a>
+        <a href="#ubicacion">Ubicación</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
   </header>
 
-  <main>
-    <section id="inicio">
-      <h2>Bienvenidos</h2>
-      <p>[por completar: texto de presentación del balneario]</p>
+  <main id="contenido">
+
+    <section id="inicio" class="hero">
+      <div class="hero-texto">
+        <h1>Piscinas Magdalena</h1>
+        <p class="hero-sub">Balneario en San Juan de Puriscal, San José</p>
+        <p>Piscinas, bar, restaurante y áreas de entretenimiento para pasar el día.</p>
+        <div class="botones">
+          <a class="boton boton-primario" href="#ubicacion">Cómo llegar</a>
+          <a class="boton boton-secundario" href="#horarios">Ver horarios</a>
+        </div>
+      </div>
     </section>
 
-    <section id="servicios">
-      <h2>Servicios</h2>
-      <p>[por completar]</p>
+    <section id="nosotros" class="seccion">
+      <div class="contenedor angosto">
+        <h2>Quiénes somos</h2>
+        <p>Piscinas Magdalena es un balneario de negocio familiar ubicado en San Juan de Puriscal, en la provincia de San José, Costa Rica. Además de las piscinas, cuenta con pulpería, bar y restaurante, para que los visitantes tengan todo en un mismo lugar.</p>
+      </div>
     </section>
 
-    <section id="horarios">
-      <h2>Horarios y tarifas</h2>
-      <p>[por completar]</p>
+    <section id="servicios" class="seccion seccion-alt">
+      <div class="contenedor">
+        <h2>Servicios</h2>
+        <ul class="tarjetas">
+          <li class="tarjeta">
+            <h3>Piscinas</h3>
+            <p>Profundidad desde 1,00 m hasta 1,60 m (media de 1,30 m), según la señalización del lugar.</p>
+          </li>
+          <li class="tarjeta">
+            <h3>Restaurante</h3>
+            <p>Servicio de restaurante disponible todos los días, incluso cuando la piscina está cerrada.</p>
+          </li>
+          <li class="tarjeta">
+            <h3>Bar</h3>
+            <p>Servicio de bar disponible todos los días.</p>
+          </li>
+          <li class="tarjeta">
+            <h3>Pulpería</h3>
+            <p>Para lo que necesite durante su visita.</p>
+          </li>
+          <li class="tarjeta">
+            <h3>Mesa de pool</h3>
+            <p>Ubicada en el área de arriba.</p>
+          </li>
+          <li class="tarjeta">
+            <h3>Entretenimiento</h3>
+            <p>Máquina de peluches y máquinas de juego.</p>
+          </li>
+        </ul>
+      </div>
     </section>
 
-    <section id="ubicacion">
-      <h2>Ubicación</h2>
-      <p>San Juan de Puriscal, Costa Rica. [por completar: dirección y cómo llegar]</p>
+    <section id="horarios" class="seccion">
+      <div class="contenedor">
+        <h2>Horarios y tarifas</h2>
+        <div class="dos-columnas">
+          <div class="panel">
+            <h3>Horario de las piscinas</h3>
+            <dl class="horario">
+              <div><dt>Martes a domingo</dt><dd>5:00 a. m. a 8:00 p. m.</dd></div>
+              <div><dt>Lunes</dt><dd>Piscinas cerradas por mantenimiento y limpieza</dd></div>
+            </dl>
+            <p class="nota">Los lunes, el bar, el restaurante y los demás servicios se mantienen disponibles.</p>
+          </div>
+          <div class="panel">
+            <h3>Entrada a las piscinas</h3>
+            <p class="precio">₡2&nbsp;000</p>
+            <p class="nota">Precio de la entrada a las piscinas.</p>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <section id="contacto">
-      <h2>Contacto</h2>
-      <p>[por completar: WhatsApp, teléfono y redes sociales]</p>
+    <section id="galeria" class="seccion seccion-alt">
+      <div class="contenedor">
+        <h2>Galería</h2>
+        <ul class="galeria">
+          <li><figure><img src="img/piscina-principal.jpg" alt="Piscina principal con el edificio de servicios al fondo" loading="lazy"><figcaption>Piscina principal</figcaption></figure></li>
+          <li><figure><img src="img/piscina-escalera.jpg" alt="Piscina con escalera de acceso y área de servicios" loading="lazy"><figcaption>Acceso a la piscina</figcaption></figure></li>
+          <li><figure><img src="img/edificio-tobogan.jpg" alt="Tobogán junto al área de servicios y la piscina" loading="lazy"><figcaption>Tobogán</figcaption></figure></li>
+          <li><figure><img src="img/area-descanso.jpg" alt="Área de descanso con sillas y mesas bajo techo" loading="lazy"><figcaption>Área de descanso</figcaption></figure></li>
+          <li><figure><img src="img/cascada-piscina-pequena.jpg" alt="Piscina pequeña con cascada rodeada de plantas" loading="lazy"><figcaption>Piscina pequeña con cascada</figcaption></figure></li>
+          <li><figure><img src="img/piscina-pequena-banca.jpg" alt="Piscina pequeña con banca de madera" loading="lazy"><figcaption>Piscina pequeña</figcaption></figure></li>
+          <li><figure><img src="img/mascota-colorida.jpg" alt="Escultura colorida de una oruga junto a una banca de madera" loading="lazy"><figcaption>Zona de recreo</figcaption></figure></li>
+          <li><figure><img src="img/tobogan-piscina.jpg" alt="Tobogán sobre la piscina de aguas cristalinas" loading="lazy"><figcaption>Tobogán y piscina</figcaption></figure></li>
+          <li><figure><img src="img/piscina-vista-cielo.jpg" alt="Piscina bajo un cielo despejado con zona de descanso al fondo" loading="lazy"><figcaption>Vista de la piscina</figcaption></figure></li>
+        </ul>
+      </div>
     </section>
+
+    <section id="reglamento" class="seccion">
+      <div class="contenedor angosto">
+        <h2>Reglamento de uso de la piscina</h2>
+        <div class="dos-columnas reglas">
+          <ul>
+            <li>Ducharse antes de ingresar a la piscina.</li>
+            <li>Uso obligatorio de traje de baño.</li>
+            <li>No correr alrededor de la piscina.</li>
+            <li>Prohibido ingresar envases de vidrio.</li>
+            <li>Prohibido comer y beber dentro de la piscina.</li>
+          </ul>
+          <ul>
+            <li>La superficie puede estar resbalosa.</li>
+            <li>Los niños deben estar acompañados de un adulto.</li>
+            <li>No lanzarse de cabeza en las partes bajas.</li>
+            <li>Prohibido fumar y vapear.</li>
+            <li>Prohibido ingresar a la piscina con bronceador.</li>
+          </ul>
+        </div>
+        <p class="nota">La administración no se hace responsable por accidentes ocasionados por el desacato del reglamento.</p>
+      </div>
+    </section>
+
+    <section id="ubicacion" class="seccion seccion-alt">
+      <div class="contenedor">
+        <h2>Ubicación</h2>
+        <p>San Juan de Puriscal, San José, Costa Rica.</p>
+        <!-- TODO: reemplazar la búsqueda por el pin exacto (ver README, sección "Mapa"). -->
+        <div class="mapa">
+          <iframe
+            title="Mapa de Piscinas Magdalena en San Juan de Puriscal"
+            src="https://www.google.com/maps?q=Piscinas+Magdalena+San+Juan+de+Puriscal&amp;output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen></iframe>
+        </div>
+        <div class="botones">
+          <a class="boton boton-primario" href="https://www.google.com/maps/search/?api=1&amp;query=Piscinas+Magdalena+San+Juan+de+Puriscal" target="_blank" rel="noopener">Abrir en Google Maps</a>
+          <a class="boton boton-secundario-oscuro" href="https://waze.com/ul?q=Piscinas%20Magdalena%20San%20Juan%20de%20Puriscal&amp;navigate=yes" target="_blank" rel="noopener">Abrir en Waze</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="seccion">
+      <div class="contenedor angosto">
+        <h2>Contacto</h2>
+        <ul class="contactos">
+          <li><span>Teléfono del balneario</span> <a href="tel:+50624169132">2416-9132</a></li>
+          <li><span>Administrador, Fabián Mora Barboza</span> <a href="tel:+50688124947">8812-4947</a></li>
+        </ul>
+      </div>
+    </section>
+
   </main>
 
   <footer class="site-footer">
-    <p>&copy; 2026 Piscinas Magdalena. Todos los derechos reservados.</p>
+    <div class="contenedor">
+      <p>&copy; 2026 Piscinas Magdalena. Todos los derechos reservados.</p>
+      <p class="credito">Sitio web desarrollado por Fiorella Porras · <a href="mailto:fiorellaporrasmora2007@gmail.com">fiorellaporrasmora2007@gmail.com</a></p>
+    </div>
   </footer>
 </body>
 </html>
