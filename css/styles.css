@@ -286,8 +286,20 @@ h3 {
 /* Galería */
 .galeria {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-  gap: 0.9rem;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem;
+}
+
+.galeria a.foto {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+  border-radius: var(--radio);
+}
+
+.galeria a.foto:focus-visible {
+  outline: 3px solid var(--amarillo);
+  outline-offset: 3px;
 }
 
 .galeria figure {
@@ -301,10 +313,11 @@ h3 {
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: cover;
+  cursor: zoom-in;
   transition: transform 0.3s ease;
 }
 
-.galeria figure:hover img {
+.galeria a.foto:hover img {
   transform: scale(1.04);
 }
 
@@ -313,10 +326,114 @@ h3 {
   left: 0;
   right: 0;
   bottom: 0;
-  padding: 1.2rem 0.8rem 0.55rem;
-  font-size: 0.92rem;
+  padding: 1.2rem 0.7rem 0.5rem;
+  font-size: 0.85rem;
+  line-height: 1.3;
   color: #fff;
   background: linear-gradient(transparent, rgba(10, 45, 75, 0.85));
+}
+
+@media (min-width: 960px) {
+  .galeria {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
+
+/* Visor de fotos */
+body:has(dialog[open]) {
+  overflow: hidden;
+}
+
+#visor {
+  width: 100vw;
+  max-width: none;
+  height: 100vh;
+  height: 100dvh;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  color: #fff;
+  background: rgba(5, 25, 40, 0.97);
+}
+
+#visor[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+.visor-area {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  overflow: auto;
+  padding: 3.5rem 0.5rem 0.5rem;
+}
+
+.visor-area img {
+  margin: auto;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  cursor: zoom-in;
+}
+
+.visor-area img.zoom {
+  max-width: none;
+  max-height: none;
+  width: 220%;
+  cursor: zoom-out;
+}
+
+@media (min-width: 960px) {
+  .visor-area img.zoom {
+    width: 160%;
+  }
+}
+
+.visor-texto {
+  text-align: center;
+  padding: 0.6rem 1rem 0.9rem;
+  font-size: 0.95rem;
+}
+
+.visor-cerrar,
+.visor-nav {
+  position: absolute;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 0;
+  border-radius: 50%;
+  font-size: 1.8rem;
+  line-height: 1;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.18);
+  cursor: pointer;
+}
+
+.visor-cerrar {
+  top: 0.6rem;
+  right: 0.6rem;
+}
+
+.visor-nav {
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.visor-ant {
+  left: 0.6rem;
+}
+
+.visor-sig {
+  right: 0.6rem;
+}
+
+.visor-cerrar:hover,
+.visor-nav:hover,
+.visor-cerrar:focus-visible,
+.visor-nav:focus-visible {
+  background: rgba(255, 255, 255, 0.35);
 }
 
 /* Reglamento */

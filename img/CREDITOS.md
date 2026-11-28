@@ -14,5 +14,8 @@ Todas las fotografías fueron tomadas por Fiorella Porras en Piscinas Magdalena 
 | mascota-colorida.jpg | Escultura decorativa en la zona de recreo |
 | tobogan-piscina.jpg | Tobogán sobre la piscina |
 | piscina-vista-cielo.jpg | Vista de la piscina |
+| piscina-mediana.jpg | Piscina mediana con tobogán |
+
+Cada foto existe en dos tamaños: `img/` (miniatura de la galería) e `img/grandes/` (versión ampliada del visor).
 
 Las fotos originales sin editar se conservan fuera del repositorio.

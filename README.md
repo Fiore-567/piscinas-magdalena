@@ -24,12 +24,13 @@ piscinas-magdalena/
 │   └── main.js
 └── img/
     ├── CREDITOS.md
-    └── (fotografías del balneario)
+    ├── (miniaturas de las fotografías)
+    └── grandes/ (versiones ampliadas para el visor)
 ```
 
 ## Secciones del sitio
 
-Inicio, Quiénes somos, Servicios, Horarios y tarifas, Galería, Reglamento, Ubicación y Contacto.
+Inicio, Quiénes somos, Servicios, Horarios y tarifas, Galería (con visor de fotos ampliables), Reglamento, Ubicación y Contacto.
 
 ## Ver el sitio en local
 
