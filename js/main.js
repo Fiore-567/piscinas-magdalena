@@ -1,0 +1,1 @@
+// Aquí irá el comportamiento del sitio (menú en celular, validación del formulario).
