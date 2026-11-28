@@ -1,6 +1,6 @@
 # Créditos de las imágenes
 
-Todas las fotografías fueron tomadas por Fiorella Porras en Piscinas Magdalena (San Juan de Puriscal), en noviembre de 2026, para uso en este sitio.
+Todas las fotografías fueron tomadas por Fiorella Porras en Piscinas Magdalena (San Juan de Puriscal), en noviembre de 2026, para uso exclusivo de este sitio web. Cualquier uso de esta información sin autorización correspondiente será sancionado de conformidad con la ley sobre derechos de autor y derechos conexos (Ley 6683).
 
 | Archivo | Descripción |
 |---|---|

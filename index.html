@@ -103,15 +103,86 @@
       <div class="contenedor">
         <h2>Galería</h2>
         <ul class="galeria">
-          <li><figure><img src="img/piscina-principal.jpg" alt="Piscina principal con el edificio de servicios al fondo" loading="lazy"><figcaption>Piscina principal</figcaption></figure></li>
-          <li><figure><img src="img/piscina-escalera.jpg" alt="Piscina con escalera de acceso y área de servicios" loading="lazy"><figcaption>Acceso a la piscina</figcaption></figure></li>
-          <li><figure><img src="img/edificio-tobogan.jpg" alt="Tobogán junto al área de servicios y la piscina" loading="lazy"><figcaption>Tobogán</figcaption></figure></li>
-          <li><figure><img src="img/area-descanso.jpg" alt="Área de descanso con sillas y mesas bajo techo" loading="lazy"><figcaption>Área de descanso</figcaption></figure></li>
-          <li><figure><img src="img/cascada-piscina-pequena.jpg" alt="Piscina pequeña con cascada rodeada de plantas" loading="lazy"><figcaption>Piscina pequeña con cascada</figcaption></figure></li>
-          <li><figure><img src="img/piscina-pequena-banca.jpg" alt="Piscina pequeña con banca de madera" loading="lazy"><figcaption>Piscina pequeña</figcaption></figure></li>
-          <li><figure><img src="img/mascota-colorida.jpg" alt="Escultura colorida de una oruga junto a una banca de madera" loading="lazy"><figcaption>Zona de recreo</figcaption></figure></li>
-          <li><figure><img src="img/tobogan-piscina.jpg" alt="Tobogán sobre la piscina de aguas cristalinas" loading="lazy"><figcaption>Tobogán y piscina</figcaption></figure></li>
-          <li><figure><img src="img/piscina-vista-cielo.jpg" alt="Piscina bajo un cielo despejado con zona de descanso al fondo" loading="lazy"><figcaption>Vista de la piscina</figcaption></figure></li>
+          <li>
+            <a class="foto" href="img/grandes/piscina-principal.jpg">
+              <figure>
+                <img src="img/piscina-principal.jpg" alt="Piscina principal con el edificio de servicios al fondo" loading="lazy">
+                <figcaption>Piscina principal</figcaption>
+              </figure>
+            </a>
+          </li>
+          <li>
+            <a class="foto" href="img/grandes/tobogan-piscina.jpg">
+              <figure>
+                <img src="img/tobogan-piscina.jpg" alt="Tobogán sobre la piscina de aguas cristalinas" loading="lazy">
+                <figcaption>Tobogán y piscina</figcaption>
+              </figure>
+            </a>
+          </li>
+          <li>
+            <a class="foto" href="img/grandes/piscina-mediana.jpg">
+              <figure>
+                <img src="img/piscina-mediana.jpg" alt="Piscina mediana junto al edificio de servicios, con tobogán y baranda" loading="lazy">
+                <figcaption>Piscina mediana</figcaption>
+              </figure>
+            </a>
+          </li>
+          <li>
+            <a class="foto" href="img/grandes/piscina-escalera.jpg">
+              <figure>
+                <img src="img/piscina-escalera.jpg" alt="Piscina con escalera de acceso y área de servicios" loading="lazy">
+                <figcaption>Acceso a la piscina</figcaption>
+              </figure>
+            </a>
+          </li>
+          <li>
+            <a class="foto" href="img/grandes/edificio-tobogan.jpg">
+              <figure>
+                <img src="img/edificio-tobogan.jpg" alt="Tobogán junto al área de servicios y la piscina" loading="lazy">
+                <figcaption>Tobogán y área de servicios</figcaption>
+              </figure>
+            </a>
+          </li>
+          <li>
+            <a class="foto" href="img/grandes/area-descanso.jpg">
+              <figure>
+                <img src="img/area-descanso.jpg" alt="Área de descanso con sillas y mesas bajo techo" loading="lazy">
+                <figcaption>Área de descanso</figcaption>
+              </figure>
+            </a>
+          </li>
+          <li>
+            <a class="foto" href="img/grandes/cascada-piscina-pequena.jpg">
+              <figure>
+                <img src="img/cascada-piscina-pequena.jpg" alt="Piscina pequeña con cascada rodeada de plantas" loading="lazy">
+                <figcaption>Piscina pequeña con cascada</figcaption>
+              </figure>
+            </a>
+          </li>
+          <li>
+            <a class="foto" href="img/grandes/piscina-pequena-banca.jpg">
+              <figure>
+                <img src="img/piscina-pequena-banca.jpg" alt="Piscina pequeña con banca de madera" loading="lazy">
+                <figcaption>Piscina pequeña</figcaption>
+              </figure>
+            </a>
+          </li>
+          <li>
+            <a class="foto" href="img/grandes/mascota-colorida.jpg">
+              <figure>
+                <img src="img/mascota-colorida.jpg" alt="Escultura colorida de una oruga junto a una banca de madera" loading="lazy">
+                <figcaption>Zona de recreo</figcaption>
+              </figure>
+            </a>
+          </li>
+          <li>
+            <a class="foto" href="img/grandes/piscina-vista-cielo.jpg">
+              <figure>
+                <img src="img/piscina-vista-cielo.jpg" alt="Piscina bajo un cielo despejado con zona de descanso al fondo" loading="lazy">
+                <figcaption>Vista de la piscina</figcaption>
+              </figure>
+            </a>
+          </li>
         </ul>
       </div>
     </section>
@@ -170,6 +241,16 @@
     </section>
 
   </main>
+
+  <dialog id="visor" aria-label="Visor de fotos">
+    <button type="button" class="visor-cerrar" aria-label="Cerrar visor">&times;</button>
+    <div class="visor-area">
+      <img id="visor-img" src="" alt="">
+    </div>
+    <button type="button" class="visor-nav visor-ant" aria-label="Foto anterior">&#8249;</button>
+    <button type="button" class="visor-nav visor-sig" aria-label="Foto siguiente">&#8250;</button>
+    <p id="visor-texto" class="visor-texto"></p>
+  </dialog>
 
   <footer class="site-footer">
     <div class="contenedor">
