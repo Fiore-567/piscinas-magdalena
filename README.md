@@ -30,7 +30,7 @@ piscinas-magdalena/
 
 ## Secciones del sitio
 
-Inicio, Quiénes somos, Servicios, Horarios y tarifas, Galería (con visor de fotos ampliables), Reglamento, Ubicación y Contacto.
+Inicio, Quiénes somos, Servicios, Menú del restaurante, Horarios y tarifas, Galería (con visor de fotos ampliables), Reglamento, Ubicación y Contacto.
 
 ## Ver el sitio en local
 

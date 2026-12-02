@@ -1,8 +1,3 @@
-// Aquí irá el comportamiento del sitio (menú en celular, validación del formulario).
-
-// Esta linea es para mantener actualizados los derechos de autor año con año.
-document.getElementById("anio").textContent = new Date().getFullYear();
-
 // Visor de fotos de la galería: ampliar, hacer zoom y navegar entre fotos.
 (function () {
   const visor = document.getElementById("visor");
