@@ -3,52 +3,401 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Piscinas Magdalena | San Juan de Puriscal</title>
-  <meta name="description" content="Piscinas Magdalena, balneario familiar en San Juan de Puriscal. Servicios, horarios, tarifas y ubicación.">
+  <title>Piscinas Magdalena | Balneario en San Juan de Puriscal</title>
+  <meta name="description" content="Piscinas Magdalena, balneario en San Juan de Puriscal, San José. Piscinas, bar, restaurante y más. Horarios, tarifas y cómo llegar.">
   <link rel="stylesheet" href="css/styles.css">
   <script src="js/main.js" defer></script>
 </head>
 <body>
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+
   <header class="site-header">
-    <h1>Piscinas Magdalena</h1>
-    <nav aria-label="Navegación principal">
-      <a href="#inicio">Inicio</a>
-      <a href="#servicios">Servicios</a>
-      <a href="#horarios">Horarios y tarifas</a>
-      <a href="#ubicacion">Ubicación</a>
-      <a href="#contacto">Contacto</a>
-    </nav>
+    <div class="contenedor header-interno">
+      <a class="marca" href="#inicio">Piscinas Magdalena</a>
+      <nav aria-label="Navegación principal">
+        <a href="#servicios">Servicios</a>
+        <a href="#menu">Menú</a>
+        <a href="#horarios">Horarios y tarifas</a>
+        <a href="#galeria">Galería</a>
+        <a href="#reglamento">Reglamento</a>
+        <a href="#ubicacion">Ubicación</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
   </header>
 
-  <main>
-    <section id="inicio">
-      <h2>Bienvenidos</h2>
-      <p>[por completar: texto de presentación del balneario]</p>
+  <main id="contenido">
+
+    <section id="inicio" class="hero">
+      <div class="hero-texto">
+        <h1>Piscinas Magdalena</h1>
+        <p class="hero-sub">Balneario en San Juan de Puriscal, San José</p>
+        <p>Piscinas, bar, restaurante y áreas de entretenimiento para pasar el día.</p>
+        <div class="botones">
+          <a class="boton boton-primario" href="#ubicacion">Cómo llegar</a>
+          <a class="boton boton-secundario" href="#horarios">Ver horarios</a>
+        </div>
+      </div>
     </section>
 
-    <section id="servicios">
-      <h2>Servicios</h2>
-      <p>[por completar]</p>
+    <section id="nosotros" class="seccion">
+      <div class="contenedor angosto">
+        <h2>Quiénes somos</h2>
+        <p>Piscinas Magdalena es un balneario de negocio familiar ubicado en San Juan de Puriscal, en la provincia de San José, Costa Rica. Además de las piscinas, cuenta con pulpería, bar y restaurante, para que los visitantes tengan todo en un mismo lugar.</p>
+      </div>
     </section>
 
-    <section id="horarios">
-      <h2>Horarios y tarifas</h2>
-      <p>[por completar]</p>
+    <section id="servicios" class="seccion seccion-alt">
+      <div class="contenedor">
+        <h2>Servicios</h2>
+        <ul class="tarjetas">
+          <li class="tarjeta">
+            <h3>Piscinas</h3>
+            <p>Profundidad desde 1,00 m hasta 1,60 m (media de 1,30 m), según la señalización del lugar.</p>
+          </li>
+          <li class="tarjeta">
+            <h3>Restaurante</h3>
+            <p>Servicio de restaurante disponible todos los días, incluso cuando la piscina está cerrada.</p>
+          </li>
+          <li class="tarjeta">
+            <h3>Bar</h3>
+            <p>Servicio de bar disponible todos los días.</p>
+          </li>
+          <li class="tarjeta">
+            <h3>Pulpería</h3>
+            <p>Para lo que necesite durante su visita.</p>
+          </li>
+          <li class="tarjeta">
+            <h3>Mesa de pool</h3>
+            <p>Ubicada en el área de arriba. Uso a ₡2&nbsp;000 por hora.</p>
+          </li>
+          <li class="tarjeta">
+            <h3>Entretenimiento</h3>
+            <p>Máquina de peluches y máquinas de juego.</p>
+          </li>
+        </ul>
+      </div>
     </section>
 
-    <section id="ubicacion">
-      <h2>Ubicación</h2>
-      <p>San Juan de Puriscal, Costa Rica. [por completar: dirección y cómo llegar]</p>
+    <section id="menu" class="seccion">
+      <div class="contenedor angosto">
+        <h2>Menú del restaurante</h2>
+        <div class="carta">
+          <img class="carta-logo" src="img/logo-el-magdalena.png" alt="El Magdalena" width="543" height="157" loading="lazy">
+          <!-- CONFIRMAR: Tabla surtida y Carne en salsa tienen dos precios en el menú impreso. Agregar qué significa cada uno (por ejemplo, tamaño). -->
+          <ul class="carta-lista">
+          <li>
+            <div class="plato">
+              <span class="plato-nombre">Nachos</span>
+              <span class="plato-desc">Carne, pollo o mixtos</span>
+            </div>
+            <span class="plato-precio">₡4&nbsp;000</span>
+          </li>
+          <li>
+            <div class="plato">
+              <span class="plato-nombre">Salchipapas</span>
+            </div>
+            <span class="plato-precio">₡3&nbsp;500</span>
+          </li>
+          <li>
+            <div class="plato">
+              <span class="plato-nombre">Tacos</span>
+            </div>
+            <span class="plato-precio">₡2&nbsp;500</span>
+          </li>
+          <li>
+            <div class="plato">
+              <span class="plato-nombre">Chifrijo</span>
+            </div>
+            <span class="plato-precio">₡4&nbsp;000</span>
+          </li>
+          <li>
+            <div class="plato">
+              <span class="plato-nombre">Ceviche</span>
+            </div>
+            <span class="plato-precio">₡4&nbsp;000</span>
+          </li>
+          <li>
+            <div class="plato">
+              <span class="plato-nombre">Hamburguesa sencilla</span>
+            </div>
+            <span class="plato-precio">₡2&nbsp;000</span>
+          </li>
+          <li>
+            <div class="plato">
+              <span class="plato-nombre">Hamburguesa especial</span>
+              <span class="plato-desc">Acompañada de papas fritas</span>
+            </div>
+            <span class="plato-precio">₡3&nbsp;000</span>
+          </li>
+          <li>
+            <div class="plato">
+              <span class="plato-nombre">Papas fritas</span>
+            </div>
+            <span class="plato-precio">₡2&nbsp;500</span>
+          </li>
+          <li>
+            <div class="plato">
+              <span class="plato-nombre">Papas fritas supremas</span>
+              <span class="plato-desc">Carne, pollo o mixtos</span>
+            </div>
+            <span class="plato-precio">₡4&nbsp;500</span>
+          </li>
+          <li>
+            <div class="plato">
+              <span class="plato-nombre">Tabla surtida</span>
+              <span class="plato-desc">Pollo, chicharrón, yuca, papas fritas y ensalada</span>
+            </div>
+            <span class="plato-precio">₡8&nbsp;000 / ₡12&nbsp;000</span>
+          </li>
+          <li>
+            <div class="plato">
+              <span class="plato-nombre">Porción de pollo frito</span>
+              <span class="plato-desc">Acompañado de yuca o papas</span>
+            </div>
+            <span class="plato-precio">₡2&nbsp;500</span>
+          </li>
+          <li>
+            <div class="plato">
+              <span class="plato-nombre">Boca de pollo frito</span>
+              <span class="plato-desc">Acompañado de tortillas tostadas</span>
+            </div>
+            <span class="plato-precio">₡1&nbsp;500</span>
+          </li>
+          <li>
+            <div class="plato">
+              <span class="plato-nombre">Nuggets de pollo</span>
+              <span class="plato-desc">Acompañados de papas fritas o tortillas tostadas</span>
+            </div>
+            <span class="plato-precio">₡5&nbsp;000</span>
+          </li>
+          <li>
+            <div class="plato">
+              <span class="plato-nombre">Plato de chicharrones</span>
+              <span class="plato-desc">Acompañado de yuca o papas fritas y ensalada</span>
+            </div>
+            <span class="plato-precio">₡5&nbsp;000</span>
+          </li>
+          <li>
+            <div class="plato">
+              <span class="plato-nombre">Filet de tilapia</span>
+              <span class="plato-desc">Acompañado de papas fritas y ensalada</span>
+            </div>
+            <span class="plato-precio">₡5&nbsp;000</span>
+          </li>
+          <li>
+            <div class="plato">
+              <span class="plato-nombre">Carne en salsa</span>
+              <span class="plato-desc">Acompañada de arroz y tortillas tostadas</span>
+            </div>
+            <span class="plato-precio">₡2&nbsp;000 / ₡4&nbsp;000</span>
+          </li>
+          <li>
+            <div class="plato">
+              <span class="plato-nombre">Arroz con camarones</span>
+              <span class="plato-desc">Acompañado de papas fritas y ensalada</span>
+            </div>
+            <span class="plato-precio">₡5&nbsp;500</span>
+          </li>
+          <li>
+            <div class="plato">
+              <span class="plato-nombre">Arroz con pollo</span>
+              <span class="plato-desc">Acompañado de papas fritas y ensalada</span>
+            </div>
+            <span class="plato-precio">₡4&nbsp;000</span>
+          </li>
+          <li>
+            <div class="plato">
+              <span class="plato-nombre">Casado</span>
+              <span class="plato-desc">Pollo frito, chicharrones, carne en salsa o pescado</span>
+            </div>
+            <span class="plato-precio">₡4&nbsp;000</span>
+          </li>
+          </ul>
+        </div>
+        <p class="nota">Los precios están en colones y pueden variar sin previo aviso.</p>
+      </div>
     </section>
 
-    <section id="contacto">
-      <h2>Contacto</h2>
-      <p>[por completar: WhatsApp, teléfono y redes sociales]</p>
+    <section id="horarios" class="seccion seccion-alt">
+      <div class="contenedor">
+        <h2>Horarios y tarifas</h2>
+        <div class="dos-columnas">
+          <div class="panel">
+            <h3>Horario de las piscinas</h3>
+            <dl class="horario">
+              <div><dt>Martes a domingo</dt><dd>5:00 a. m. a 8:00 p. m.</dd></div>
+              <div><dt>Lunes</dt><dd>Las piscinas suelen cerrar por mantenimiento y limpieza</dd></div>
+            </dl>
+            <p class="nota">Algunos lunes las piscinas sí abren, por ejemplo cuando la limpieza se hizo el domingo. Para estar seguro, llame antes de visitarnos. El bar, el restaurante y los demás servicios se mantienen disponibles todos los días.</p>
+          </div>
+          <div class="panel">
+            <h3>Entrada a las piscinas</h3>
+            <p class="precio">₡2&nbsp;000</p>
+            <p class="nota">Precio de la entrada a las piscinas.</p>
+          </div>
+        </div>
+      </div>
     </section>
+
+    <section id="galeria" class="seccion">
+      <div class="contenedor">
+        <h2>Galería</h2>
+        <ul class="galeria">
+          <li>
+            <a class="foto" href="img/grandes/piscina-principal.jpg">
+              <figure>
+                <img src="img/piscina-principal.jpg" alt="Piscina principal con el edificio de servicios al fondo" loading="lazy">
+                <figcaption>Piscina principal</figcaption>
+              </figure>
+            </a>
+          </li>
+          <li>
+            <a class="foto" href="img/grandes/tobogan-piscina.jpg">
+              <figure>
+                <img src="img/tobogan-piscina.jpg" alt="Tobogán sobre la piscina de aguas cristalinas" loading="lazy">
+                <figcaption>Tobogán y piscina</figcaption>
+              </figure>
+            </a>
+          </li>
+          <li>
+            <a class="foto" href="img/grandes/piscina-mediana.jpg">
+              <figure>
+                <img src="img/piscina-mediana.jpg" alt="Piscina mediana junto al edificio de servicios, con tobogán y baranda" loading="lazy">
+                <figcaption>Piscina mediana</figcaption>
+              </figure>
+            </a>
+          </li>
+          <li>
+            <a class="foto" href="img/grandes/piscina-escalera.jpg">
+              <figure>
+                <img src="img/piscina-escalera.jpg" alt="Piscina con escalera de acceso y área de servicios" loading="lazy">
+                <figcaption>Acceso a la piscina</figcaption>
+              </figure>
+            </a>
+          </li>
+          <li>
+            <a class="foto" href="img/grandes/edificio-tobogan.jpg">
+              <figure>
+                <img src="img/edificio-tobogan.jpg" alt="Tobogán junto al área de servicios y la piscina" loading="lazy">
+                <figcaption>Tobogán y área de servicios</figcaption>
+              </figure>
+            </a>
+          </li>
+          <li>
+            <a class="foto" href="img/grandes/area-descanso.jpg">
+              <figure>
+                <img src="img/area-descanso.jpg" alt="Área de descanso con sillas y mesas bajo techo" loading="lazy">
+                <figcaption>Área de descanso</figcaption>
+              </figure>
+            </a>
+          </li>
+          <li>
+            <a class="foto" href="img/grandes/cascada-piscina-pequena.jpg">
+              <figure>
+                <img src="img/cascada-piscina-pequena.jpg" alt="Piscina pequeña con cascada rodeada de plantas" loading="lazy">
+                <figcaption>Piscina pequeña con cascada</figcaption>
+              </figure>
+            </a>
+          </li>
+          <li>
+            <a class="foto" href="img/grandes/piscina-pequena-banca.jpg">
+              <figure>
+                <img src="img/piscina-pequena-banca.jpg" alt="Piscina pequeña con banca de madera" loading="lazy">
+                <figcaption>Piscina pequeña</figcaption>
+              </figure>
+            </a>
+          </li>
+          <li>
+            <a class="foto" href="img/grandes/mascota-colorida.jpg">
+              <figure>
+                <img src="img/mascota-colorida.jpg" alt="Escultura colorida de una oruga junto a una banca de madera" loading="lazy">
+                <figcaption>Zona de recreo</figcaption>
+              </figure>
+            </a>
+          </li>
+          <li>
+            <a class="foto" href="img/grandes/piscina-vista-cielo.jpg">
+              <figure>
+                <img src="img/piscina-vista-cielo.jpg" alt="Piscina bajo un cielo despejado con zona de descanso al fondo" loading="lazy">
+                <figcaption>Vista de la piscina</figcaption>
+              </figure>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="reglamento" class="seccion seccion-alt">
+      <div class="contenedor angosto">
+        <h2>Reglamento de uso de la piscina</h2>
+        <div class="dos-columnas reglas">
+          <ul>
+            <li>Ducharse antes de ingresar a la piscina.</li>
+            <li>Uso obligatorio de traje de baño.</li>
+            <li>No correr alrededor de la piscina.</li>
+            <li>Prohibido ingresar envases de vidrio.</li>
+            <li>Prohibido comer y beber dentro de la piscina.</li>
+          </ul>
+          <ul>
+            <li>La superficie puede estar resbalosa.</li>
+            <li>Los niños deben estar acompañados de un adulto.</li>
+            <li>No lanzarse de cabeza en las partes bajas.</li>
+            <li>Prohibido fumar y vapear.</li>
+            <li>Prohibido ingresar a la piscina con bronceador.</li>
+          </ul>
+        </div>
+        <p class="nota">La administración no se hace responsable por accidentes ocasionados por el desacato del reglamento.</p>
+      </div>
+    </section>
+
+    <section id="ubicacion" class="seccion">
+      <div class="contenedor">
+        <h2>Ubicación</h2>
+        <p>San Juan de Puriscal, San José, Costa Rica.</p>
+        <!-- TODO: reemplazar la búsqueda por el pin exacto (ver README, sección "Mapa"). -->
+        <div class="mapa">
+          <iframe
+            title="Mapa de Piscinas Magdalena en San Juan de Puriscal"
+            src="https://www.google.com/maps?q=Piscinas+Magdalena+San+Juan+de+Puriscal&amp;output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen></iframe>
+        </div>
+        <div class="botones">
+          <a class="boton boton-primario" href="https://www.google.com/maps/search/?api=1&amp;query=Piscinas+Magdalena+San+Juan+de+Puriscal" target="_blank" rel="noopener">Abrir en Google Maps</a>
+          <a class="boton boton-secundario-oscuro" href="https://waze.com/ul?q=Piscinas%20Magdalena%20San%20Juan%20de%20Puriscal&amp;navigate=yes" target="_blank" rel="noopener">Abrir en Waze</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="seccion seccion-alt">
+      <div class="contenedor angosto">
+        <h2>Contacto</h2>
+        <ul class="contactos">
+          <li><span>Teléfono del balneario</span> <a href="tel:+50624169132">2416-9132</a></li>
+          <li><span>Administrador, Fabián Mora Barboza</span> <a href="tel:+50688124947">8812-4947</a></li>
+        </ul>
+      </div>
+    </section>
+
   </main>
 
+  <dialog id="visor" aria-label="Visor de fotos">
+    <button type="button" class="visor-cerrar" aria-label="Cerrar visor">&times;</button>
+    <div class="visor-area">
+      <img id="visor-img" src="" alt="">
+    </div>
+    <button type="button" class="visor-nav visor-ant" aria-label="Foto anterior">&#8249;</button>
+    <button type="button" class="visor-nav visor-sig" aria-label="Foto siguiente">&#8250;</button>
+    <p id="visor-texto" class="visor-texto"></p>
+  </dialog>
+
   <footer class="site-footer">
-    <p>&copy; 2026 Piscinas Magdalena. Todos los derechos reservados.</p>
+    <div class="contenedor">
+      <p>&copy; 2026 Piscinas Magdalena. Todos los derechos reservados.</p>
+      <p class="credito">Sitio web desarrollado por Fiorella Porras · <a href="mailto:fiorellaporrasmora2007@gmail.com">fiorellaporrasmora2007@gmail.com</a></p>
+    </div>
   </footer>
 </body>
 </html>
